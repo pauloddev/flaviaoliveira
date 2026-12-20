@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flávia Oliveira Fotografia</title>
+<meta name="claude:search" content="Linkpage da fotógrafa Flávia Oliveira em Monte Alto e região: fundo preto com foto clara no topo, botões liquid glass dourados, galeria, carrossel de vídeos e formulário que abre o WhatsApp.">
+<meta name="description" content="Traduzo emoções em imagens. Fotografia de eventos, ensaios e famílias, conteúdo para empresas. Monte Alto e região.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Flávia Oliveira Fotografia">
+<meta property="og:description" content="Traduzo emoções em imagens. Monte Alto e região.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flaviaoliveira.vercel.app">
+<meta property="og:image" content="https://flaviaoliveira.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://flaviaoliveira.vercel.app/og.png">
+<link rel="icon" href="og.png">
+<style>
+@font-face{font-family:Cormorant;font-weight:400;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:600;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-style:italic;font-weight:400;src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:300;src:url(fonts/jost-latin-300-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:400;src:url(fonts/jost-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:500;src:url(fonts/jost-latin-500-normal.woff2) format("woff2");font-display:swap}
+
+:root{--bg:#000;--ink:#f6f1e7;--soft:#b3ab9c;--line:rgba(255,255,255,.14);--tint:#111;--gold:#e2bd6e}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;background:#000;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:300;line-height:1.6;min-height:100vh;overflow-x:hidden}
+/* luz suave atrás do vidro */
+body::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;background:
+ radial-gradient(42% 26% at 12% 10%,rgba(226,189,110,.30),transparent 70%),
+ radial-gradient(38% 24% at 92% 40%,rgba(226,189,110,.20),transparent 70%),
+ radial-gradient(44% 26% at 16% 82%,rgba(226,189,110,.26),transparent 70%),
+ radial-gradient(36% 22% at 88% 92%,rgba(226,189,110,.18),transparent 70%)}
+a{color:inherit;text-decoration:none}
+.serif{font-family:Cormorant,Georgia,serif}
+
+#intro{position:fixed;inset:0;z-index:100;background:#000;display:flex;align-items:center;justify-content:center;transition:opacity .8s ease,visibility .8s}
+#intro.hide{opacity:0;visibility:hidden}
+#intro img{width:min(62vw,280px);opacity:0;transform:scale(.94);animation:introIn 1.3s .2s ease forwards}
+@keyframes introIn{to{opacity:1;transform:none}}
+
+.topbg{position:absolute;top:0;left:0;right:0;height:min(78vh,720px);z-index:0;pointer-events:none;background:url(assets/bg.jpg) center top/cover no-repeat;opacity:.85;-webkit-mask-image:linear-gradient(to bottom,#000 0,rgba(0,0,0,.85) 38%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0,rgba(0,0,0,.85) 38%,transparent 100%)}
+.wrap{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:0 22px 40px}
+
+/* hero */
+.hero{padding-top:34px;text-align:center}
+.arch{width:min(82%,340px);aspect-ratio:4/5;margin:0 auto;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 18px 60px rgba(226,189,110,.22),0 0 0 1px rgba(226,189,110,.35)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.logo{display:block;width:min(70%,280px);height:auto;margin:0 auto 18px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.85)) drop-shadow(0 0 14px rgba(0,0,0,.6))}
+.tag{font-family:Cormorant,serif;font-style:italic;font-size:23px;margin:20px auto 0;line-height:1.3}
+.pill{display:inline-flex;align-items:center;gap:8px;margin-top:16px;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:400;background:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.pill svg{width:17px;height:17px;color:var(--gold)}
+
+/* botões liquid glass */
+.btns{display:grid;gap:12px;margin-top:26px}
+.btn{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:16px 22px;font-size:15px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#1b1406;cursor:pointer;font-family:inherit;
+ border:1px solid rgba(255,244,205,.85);
+ background:linear-gradient(135deg,#f6e2ad 0%,#e4c075 52%,#b8903f 100%);
+ -webkit-backdrop-filter:blur(16px) saturate(190%);backdrop-filter:blur(16px) saturate(190%);
+ box-shadow:inset 0 1px 1px rgba(255,252,230,.95),inset 0 -10px 18px rgba(120,85,20,.35),inset 0 0 0 1px rgba(244,222,150,.35),0 10px 30px rgba(226,189,110,.38);
+ transition:transform .25s ease,box-shadow .25s ease}
+.btn::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(255,255,255,0) 52%);opacity:.55}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(255,255,255,.8),transparent);transform:skewX(-20deg);transition:left .8s ease}
+.btn:hover::after{left:140%}
+.btn:hover{transform:translateY(-2px);box-shadow:inset 0 1px 1px rgba(255,252,230,.95),inset 0 -10px 18px rgba(120,85,20,.35),0 14px 38px rgba(226,189,110,.55)}
+.btn:active{transform:scale(.98)}
+.btn.solid{color:#1b1406}
+.btn.sm{text-transform:none;letter-spacing:.02em;font-size:15px;padding:14px 18px}
+.btn svg{width:18px;height:18px;flex:none}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo .btn{padding:15px 8px;font-size:12px;letter-spacing:.08em;white-space:nowrap;gap:8px}
+
+section{margin-top:56px}
+.eyebrow{display:block;text-align:center;letter-spacing:.45em;font-size:11px;text-transform:uppercase;color:var(--gold);padding-left:.45em}
+h2{font-family:Cormorant,serif;font-weight:500;font-size:34px;line-height:1.1;text-align:center;margin:8px 0 6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px 0 26px;color:var(--gold)}
+.orn::before,.orn::after{content:"";height:1px;width:46px;background:var(--line)}
+.note{margin-top:22px;text-align:center;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-family:Cormorant,serif;font-style:italic;font-size:20px;line-height:1.35}
+
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ph{display:block;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--tint)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.ph:hover img{transform:scale(1.04)}
+
+/* carrossel de vídeos */
+.vcar{position:relative;margin:0 -22px;overflow:hidden;padding:8px 0 26px}
+.vtrack{display:flex;gap:14px;will-change:transform;transition:transform .55s cubic-bezier(.22,.8,.3,1)}
+.vc{flex:none;width:62vw;max-width:300px;aspect-ratio:540/742;border-radius:20px;overflow:hidden;background:var(--tint);transform:scale(.84);opacity:.75;filter:blur(5px);transition:transform .55s ease,filter .55s ease,opacity .55s ease;box-shadow:0 10px 36px rgba(226,189,110,.14)}
+.vc.on{transform:scale(1);opacity:1;filter:none}
+.vc video{width:100%;height:100%;object-fit:cover;display:block}
+.vnav{position:absolute;top:50%;z-index:3;width:46px;height:46px;margin-top:-23px;border-radius:50%;color:#1b1406;display:flex;align-items:center;justify-content:center;cursor:pointer;
+ border:1px solid rgba(255,244,205,.85);
+ background:linear-gradient(135deg,#f6e2ad,#c9a24f);
+ -webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);
+ box-shadow:inset 0 1px 1px rgba(255,252,230,.95),inset 0 -6px 12px rgba(120,85,20,.35),0 6px 20px rgba(226,189,110,.4)}
+.vnav svg{width:20px;height:20px}
+.vnav.prev{left:8px}.vnav.next{right:8px}
+
+/* ensaios */
+.svcs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.svcs .svc:last-child:nth-child(odd){grid-column:1/-1;justify-content:center}
+.svc{cursor:pointer;display:flex;align-items:center;gap:11px;height:62px;padding:0 14px;border:1px solid rgba(255,255,255,.16);border-radius:16px;
+ background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.03));-webkit-backdrop-filter:blur(12px) saturate(170%);backdrop-filter:blur(12px) saturate(170%);
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.25),0 6px 18px rgba(0,0,0,.4);
+ opacity:0;transform:translateY(14px) scale(.96);transition:opacity .5s ease,transform .5s ease,background .25s,color .25s}
+.svc svg{width:26px;height:26px;flex:none;color:var(--gold);transition:color .25s,transform .4s}
+.svc span{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.svc b{font-family:Cormorant,serif;font-weight:600;font-size:18px}
+.svc small{font-size:11px;color:var(--soft);letter-spacing:.02em;transition:color .25s}
+.reveal.in .svc{opacity:1;transform:none}
+.reveal.in .svc:nth-child(2){transition-delay:.06s}.reveal.in .svc:nth-child(3){transition-delay:.12s}.reveal.in .svc:nth-child(4){transition-delay:.18s}
+.reveal.in .svc:nth-child(5){transition-delay:.24s}.reveal.in .svc:nth-child(6){transition-delay:.3s}.reveal.in .svc:nth-child(7){transition-delay:.36s}.reveal.in .svc:nth-child(8){transition-delay:.42s}
+.svc:hover,.svc:active{background:linear-gradient(135deg,#f6e2ad,#c9a24f);color:#1b1406;transition-delay:0s}
+.svc:hover svg,.svc:active svg{color:#1b1406;transform:scale(1.15) rotate(-6deg)}
+.svc:hover small,.svc:active small{color:#3a2c0e}
+
+/* o estúdio */
+.bio{text-align:center;font-family:Cormorant,serif;font-size:22px;line-height:1.4;margin-bottom:22px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fact{border:1px solid var(--line);border-radius:18px;padding:18px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:108px;background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.fact .n{font-family:Cormorant,serif;font-weight:600;font-size:27px;line-height:1.1;color:var(--ink)}
+.fact .t{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.35}
+
+.card{border:1px solid var(--line);border-radius:22px;padding:24px 22px;background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.card .lead{text-align:center;font-family:Cormorant,serif;font-size:23px;font-weight:500;margin-bottom:4px}
+.card .txt{text-align:center;font-size:15px;color:var(--soft);margin-bottom:18px}
+.stack{display:grid;gap:10px}
+.addr{text-align:center}
+.addr p{font-size:16px;line-height:1.7}
+.addr .serif{font-size:23px;font-weight:500;margin-bottom:4px}
+.addr .btn{margin-top:20px}
+
+form{display:grid;gap:12px}
+label{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);display:block;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-weight:300;font-size:16px;color:var(--ink);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 16px;outline:none;transition:border .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+option{background:#111;color:#fff}
+input::placeholder,textarea::placeholder{color:#8f887a}
+textarea{min-height:100px;resize:vertical}
+.hint{font-size:13px;color:var(--soft);text-align:center;margin-top:2px}
+
+footer{margin-top:60px;padding-top:26px;border-top:1px solid var(--line);text-align:center}
+footer img{width:150px;height:auto}
+footer p{font-size:13px;color:var(--soft);margin-top:6px}
+.credit{display:inline-block;margin-top:18px;font-size:13px;color:var(--soft)}
+.credit a{font-weight:700;color:#f26a1b}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+.hours{margin-top:16px;text-align:left;border-top:1px solid var(--line);padding-top:14px}
+.hours b{display:block;text-align:center;font-family:Cormorant,serif;font-size:21px;font-weight:600;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;gap:12px;font-size:15px;padding:5px 8px;border-radius:8px;color:var(--soft)}
+.hours div.today{background:rgba(226,189,110,.22);color:#fff;font-weight:500}
+.mission{margin-top:22px;text-align:center;font-family:Cormorant,serif;font-style:italic;font-size:21px;line-height:1.4}
+</style>
+</head>
+<body>
+
+<div id="intro"><img src="assets/logo.png" alt="Flávia Oliveira Fotografia"></div>
+
+<div class="topbg" aria-hidden="true"></div>
+
+<main class="wrap">
+
+  <header class="hero">
+    <h1><img class="logo" src="assets/logo.png" alt="Flávia Oliveira Fotografia"></h1>
+    <div class="arch"><img src="assets/flavia.jpg" alt="Flávia Oliveira, fotógrafa"></div>
+    <p class="tag">Traduzo emoções em imagens</p>
+    <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2.5h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg> Monte Alto e região</span>
+
+    <div class="btns">
+      <a class="btn solid" id="ctaAgendar" href="https://wa.me/5516997116791" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> Agendar meu ensaio</a>
+      <div class="duo">
+        <a class="btn" href="https://www.instagram.com/flaviaoliveira_fotografia/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg> Instagram</a>
+        <a class="btn" href="https://wa.me/5516997116791" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12z"/></svg> WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="reveal">
+    <span class="eyebrow">Portfólio</span>
+    <h2>Momentos em destaque</h2>
+    <div class="orn">✦</div>
+    <div class="gal"><a class="ph" href="assets/f01.jpg"><img src="assets/f01.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a><a class="ph" href="assets/f03.jpg"><img src="assets/f03.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a><a class="ph" href="assets/f04.jpg"><img src="assets/f04.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a><a class="ph" href="assets/f05.jpg"><img src="assets/f05.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a><a class="ph" href="assets/f06.jpg"><img src="assets/f06.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a><a class="ph" href="assets/f07.jpg"><img src="assets/f07.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a><a class="ph" href="assets/f08.jpg"><img src="assets/f08.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a><a class="ph" href="assets/f09.jpg"><img src="assets/f09.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a><a class="ph" href="assets/f10.jpg"><img src="assets/f10.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a><a class="ph" href="assets/f11.jpg"><img src="assets/f11.jpg" alt="Ensaio fotográfico Flávia Oliveira" loading="lazy"></a></div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">Vídeos</span>
+    <h2>Bastidores e ensaios</h2>
+    <div class="orn">✦</div>
+    <div class="vcar" id="vcar">
+      <div class="vtrack" id="vtrack"><div class="vc"><video data-src="videos/v01.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v02.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v03.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v04.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v05.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v06.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v07.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v08.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v09.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v10.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v11.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v12.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v13.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v14.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v15.mp4" muted loop playsinline preload="metadata"></video></div><div class="vc"><video data-src="videos/v16.mp4" muted loop playsinline preload="metadata"></video></div></div>
+      <button class="vnav prev" id="vprev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="vnav next" id="vnext" aria-label="Próximo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">Sobre</span>
+    <h2>Minha missão</h2>
+    <div class="orn">✦</div>
+    <p class="bio">Traduzir emoções em imagens, criar conexões por meio da fotografia e oferecer a você mais do que fotos: memórias que durarão para sempre.<span style="display:block;margin-top:6px">❤️📸</span></p>
+    <div class="facts">
+      <div class="fact"><span class="n">Eventos</span><span class="t">fotos, vídeos e cobertura</span></div>
+      <div class="fact"><span class="n">Ensaios</span><span class="t">e famílias</span></div>
+      <div class="fact"><span class="n">Empresas</span><span class="t">conteúdo e divulgação</span></div>
+      <div class="fact"><span class="n">Monte Alto</span><span class="t">e região</span></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">Serviços</span>
+    <h2>Escolha o seu<br>ensaio</h2>
+    <div class="orn">✦</div>
+    <div class="svcs"><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span><b>Eventos</b><small>fotos e cobertura</small></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2.5h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg><span><b>Ensaios</b><small>fotográficos</small></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.6"/><circle cx="16.5" cy="9.5" r="2"/><path d="M3 20c.3-3.6 2.4-5.6 5-5.6s4.7 2 5 5.6"/><path d="M14.5 20c.2-2.6 1.6-4 3-4s2.8 1.4 3 4"/></svg><span><b>Famílias</b><small>momentos juntos</small></span></div><div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/><path d="M3 13h18"/></svg><span><b>Empresas</b><small>conteúdo e divulgação</small></span></div></div>
+  </section>
+
+  <section class="reveal">
+    <span class="eyebrow">Atendimento</span>
+    <h2>Fale comigo</h2>
+    <div class="orn">✦</div>
+    <div class="card">
+      <p class="lead">Vamos eternizar o seu momento</p>
+      <p class="txt">Chame no WhatsApp e combine o melhor dia para o seu ensaio ou evento.</p>
+      <div class="stack">
+        <a class="btn solid sm" href="https://wa.me/5516997116791" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12z"/></svg> WhatsApp (16) 99711-6791</a>
+        <a class="btn sm" href="https://www.instagram.com/flaviaoliveira_fotografia/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg> @flaviaoliveira_fotografia</a>
+        <a class="btn sm" href="https://www.facebook.com/profile.php?id=100065422902347" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h2.5V4.5H14A3.5 3.5 0 0 0 10.5 8v2H8v3.5h2.5V20H14v-6.5h2.5L17 10h-3V8.5c0-.3.2-.5.5-.5z"/></svg> Facebook</a>
+        <a class="btn sm" href="mailto:flaviinha.oliveira@icloud.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg> flaviinha.oliveira@icloud.com</a>
+      </div>
+      <div class="hours" id="hours">
+        <b>Horário de atendimento</b>
+        <div data-d="1"><span>Segunda</span><span>09:00 – 18:00</span></div>
+        <div data-d="2"><span>Terça</span><span>09:00 – 18:00</span></div>
+        <div data-d="3"><span>Quarta</span><span>09:00 – 18:00</span></div>
+        <div data-d="4"><span>Quinta</span><span>09:00 – 18:00</span></div>
+        <div data-d="5"><span>Sexta</span><span>09:00 – 18:00</span></div>
+        <div data-d="6"><span>Sábado</span><span>09:00 – 18:00</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal" id="agendar">
+    <span class="eyebrow">Agenda</span>
+    <h2>Vamos conversar?</h2>
+    <div class="orn">✦</div>
+    <form id="form">
+      <div><label for="nome">Seu nome</label><input id="nome" type="text" placeholder="Como posso te chamar?" autocomplete="name"></div>
+      <div><label for="tipo">O que você procura</label>
+        <select id="tipo">
+          <option value="">Escolha (opcional)</option>
+          <option>Eventos</option><option>Ensaios</option><option>Famílias</option><option>Empresas</option>
+        </select></div>
+      <div><label for="msg">Mensagem</label><textarea id="msg" placeholder="Conte um pouquinho sobre o que você sonha..."></textarea></div>
+      <button class="btn solid" type="submit">Enviar mensagem</button>
+      <p class="hint">Nenhum campo é obrigatório.</p>
+    </form>
+  </section>
+
+  <footer>
+    <img src="assets/logo.png" alt="Flávia Oliveira Fotografia">
+    <p>Monte Alto e região</p>
+    <span class="credit">Página criada por <a href="https://wa.me/5513996884284" target="_blank" rel="noopener">Logotop Design</a></span>
+  </footer>
+</main>
+
+<script>
+const WHATS = "5516997116791";
+const INSTA = "flaviaoliveira_fotografia";
+
+window.addEventListener("load",()=>setTimeout(()=>document.getElementById("intro").classList.add("hide"),2100));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* carrossel de vídeos: infinito, centro em destaque */
+(function(){
+  const track=document.getElementById("vtrack"),car=document.getElementById("vcar");
+  const orig=[...track.children],N=orig.length;
+  const before=orig.map(n=>n.cloneNode(true)),after=orig.map(n=>n.cloneNode(true));
+  before.forEach(n=>track.insertBefore(n,track.firstChild));after.forEach(n=>track.appendChild(n));
+  let idx=N,busy=false;
+  const items=()=>[...track.children];
+  function load(v){if(!v.getAttribute("src")){v.src=v.dataset.src+"#t=0.1"}}
+  function pos(anim){
+    const its=items(),it=its[idx];
+    const x=it.offsetLeft+it.offsetWidth/2-car.clientWidth/2;
+    track.style.transition=anim?"":"none";
+    track.style.transform="translateX("+(-x)+"px)";
+    its.forEach((e,i)=>{
+      const v=e.firstChild;e.classList.toggle("on",i===idx);
+      if(Math.abs(i-idx)<=2)load(v);
+      if(i===idx){if(anim)v.currentTime=0;v.play().catch(()=>{})}else v.pause();
+    });
+  }
+  function go(d){
+    if(busy)return;busy=true;idx+=d;pos(true);
+    setTimeout(()=>{
+      if(idx>=2*N)idx-=N; if(idx<N)idx+=N;
+      pos(false);busy=false;
+    },580);
+  }
+  document.getElementById("vnext").onclick=()=>go(1);
+  document.getElementById("vprev").onclick=()=>go(-1);
+  items().forEach((e,i)=>e.addEventListener("click",()=>{if(i>idx)go(1);else if(i<idx)go(-1)}));
+  let sx=null;car.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+  car.addEventListener("touchend",e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);sx=null});
+  window.addEventListener("resize",()=>pos(false));
+  window.addEventListener("load",()=>setTimeout(()=>pos(false),50));
+  document.addEventListener("visibilitychange",()=>{if(document.hidden)items().forEach(e=>e.firstChild.pause());else pos(false)});
+  new IntersectionObserver(es=>es.forEach(e=>{const v=items()[idx].firstChild;e.isIntersecting?v.play().catch(()=>{}):v.pause()}),{threshold:.2}).observe(car);
+  pos(false);
+})();
+
+/* mensagem personalizada */
+function montar(){
+  const n=document.getElementById("nome").value.trim();
+  const t=document.getElementById("tipo").value;
+  const m=document.getElementById("msg").value.trim();
+  let txt="Olá, Flávia!";
+  txt+=n?" Me chamo "+n+" e vim pela sua linkpage.":" Vim pela sua linkpage.";
+  txt+=t?" Tenho interesse em "+t+".":" Gostaria de agendar um ensaio.";
+  if(m) txt+=" "+m;
+  return txt;
+}
+function enviar(){
+  const txt=montar();
+  if(WHATS){window.open("https://wa.me/"+WHATS+"?text="+encodeURIComponent(txt),"_blank");}
+  else{try{navigator.clipboard.writeText(txt)}catch(e){}window.open("https://ig.me/m/"+INSTA,"_blank");}
+}
+document.getElementById("form").addEventListener("submit",e=>{e.preventDefault();enviar()});
+document.getElementById("ctaAgendar").addEventListener("click",e=>{e.preventDefault();enviar()});
+document.querySelectorAll(".svc").forEach(c=>c.addEventListener("click",()=>{
+  const k=c.querySelector("b").textContent.trim();
+  const s=document.getElementById("tipo");
+  [...s.options].forEach(o=>{if(o.text===k)s.value=o.value});
+  document.getElementById("agendar").scrollIntoView({behavior:"smooth"});
+}));
+(function(){const d=document.querySelector('#hours [data-d="'+new Date().getDay()+'"]');if(d)d.classList.add("today")})();
+</script>
+</body>
+</html>
